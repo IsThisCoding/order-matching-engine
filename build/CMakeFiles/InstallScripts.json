@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/michaelf/Projects/order-matching-engine/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

@@ -1,8 +1,0 @@
-[
-{
-  "directory": "/home/michaelf/Projects/order-matching-engine/build",
-  "command": "/usr/bin/c++  -I/home/michaelf/Projects/order-matching-engine/src -std=gnu++20 -o CMakeFiles/order_matching_engine.dir/src/main.cpp.o -c /home/michaelf/Projects/order-matching-engine/src/main.cpp",
-  "file": "/home/michaelf/Projects/order-matching-engine/src/main.cpp",
-  "output": "CMakeFiles/order_matching_engine.dir/src/main.cpp.o"
-}
-]
